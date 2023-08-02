@@ -6,7 +6,7 @@ When this disease stops responding to insulin replacement, pancreas transplant i
 
 Do you have someone who needs to know more about pancreatic transplants. Or, is it that you are trying to search for some information yourself, for your kid or your loved ones? Let us then get into knowing which can be the best hospitals for pancreas transplant in India.
 
-Foremost pancreatic transplant hospitals in India
+Foremost pancreatic transplant hospitals in India [https://www.healthtrip.com/blog/apollo-hospitals-cutting-edge-technologies-equipment](https://www.healthtrip.com/)
 
 Some of the most advanced centres for undertaking the pancreas transplant surgery for your child or your loved ones are listed below.
 
